@@ -1,0 +1,377 @@
+/* Bespoke Responsive Layout Navigation */
+.header-nav {
+  position: fixed;
+  top: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  max-width: 900px;
+  height: 64px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1.75rem;
+  z-index: 1000;
+  border-radius: 16px;
+}
+
+.brand-logo {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  color: var(--text-main);
+}
+
+.link-items {
+  display: flex;
+  gap: 1.75rem;
+  list-style: none;
+}
+
+.link-items a {
+  color: var(--text-sub);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.link-items a:hover {
+  color: var(--accent-primary);
+}
+
+/* Dynamic Mobile Control */
+.mobile-nav-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--text-main);
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .link-items {
+    display: none;
+  }
+  .mobile-nav-btn {
+    display: block;
+  }
+}
+
+/* Unique Hero Blueprint */
+.bespoke-hero {
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 140px;
+  position: relative;
+}
+
+.title-hero {
+  font-size: 4.25rem;
+  line-height: 1.1;
+  font-weight: 800;
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.03em;
+}
+
+.subtitle-hero {
+  font-size: 1.25rem;
+  color: var(--text-sub);
+  max-width: 620px;
+  margin-bottom: 2.75rem;
+  font-weight: 400;
+}
+
+.action-hero {
+  display: flex;
+  gap: 1.25rem;
+}
+
+@media (max-width: 768px) {
+  .title-hero {
+    font-size: 2.75rem;
+  }
+}
+
+/* Section Blueprint */
+.head-section {
+  margin-bottom: 4rem;
+}
+
+.title-section {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.02em;
+}
+
+.desc-section {
+  font-size: 1.15rem;
+  color: var(--text-sub);
+  max-width: 580px;
+}
+
+/* Exceptional Grid & Project Cards */
+.grid-projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2.5rem;
+}
+
+.img-wrapper-project {
+  position: relative;
+  height: 220px;
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--bg-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.img-project {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.custom-card:hover .img-project {
+  transform: scale(1.04);
+}
+
+.details-project {
+  padding: 1.75rem;
+}
+
+.title-project {
+  font-size: 1.35rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  letter-spacing: -0.01em;
+}
+
+.description-project {
+  font-size: 0.95rem;
+  color: var(--text-sub);
+  margin-bottom: 1.5rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.tags-project {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.tag-project {
+  background: var(--bg-subtle);
+  color: var(--text-sub);
+  padding: 0.35rem 0.75rem;
+  border-radius: 8px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border: 1px solid var(--border-subtle);
+}
+
+.links-project {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.link-project {
+  color: var(--text-sub);
+  text-decoration: none;
+  font-size: 0.875rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  transition: color 0.3s ease;
+}
+
+.link-project:hover {
+  color: var(--accent-primary);
+}
+
+/* About Grid */
+.grid-about {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 5rem;
+  align-items: flex-start;
+}
+
+.badges-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+@media (max-width: 768px) {
+  .grid-about {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+  }
+}
+
+/* Creative Timeline Structure */
+.timeline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 3.25rem;
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 2.75rem;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+  left: 0;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--accent-primary);
+  border: 3px solid #ffffff;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+}
+
+.timeline-item::after {
+  content: '';
+  position: absolute;
+  top: 24px;
+  left: 6.5px;
+  bottom: -40px;
+  width: 1px;
+  background: var(--border-subtle);
+}
+
+.timeline-item:last-child::after {
+  display: none;
+}
+
+.header-timeline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.role-timeline {
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.company-timeline {
+  color: var(--accent-primary);
+  font-weight: 600;
+}
+
+.time-timeline {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.desc-timeline {
+  color: var(--text-sub);
+}
+
+@media (max-width: 640px) {
+  .header-timeline {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.25rem;
+  }
+}
+
+/* Contact Module Layout */
+.grid-contact {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  gap: 4.5rem;
+}
+
+.card-contact-info {
+  padding: 2.5rem;
+  border-radius: 20px;
+  height: 100%;
+}
+
+.title-contact-info {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+.list-contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.item-contact-info {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.icon-contact-info {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-subtle);
+  color: var(--accent-primary);
+}
+
+.label-contact-info {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.value-contact-info {
+  font-size: 1rem;
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .grid-contact {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+  }
+}
+
+/* Footnote Stylings */
+.footer-wrap {
+  text-align: center;
+  padding: 4rem 1.5rem 3rem;
+  border-top: 1px solid var(--border-subtle);
+  margin-top: 6rem;
+}
+
+.logo-footer {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+.text-footer {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
